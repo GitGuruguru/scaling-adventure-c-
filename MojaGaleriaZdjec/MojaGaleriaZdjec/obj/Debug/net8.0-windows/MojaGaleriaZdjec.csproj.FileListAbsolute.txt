@@ -1,0 +1,36 @@
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\bin\Debug\net8.0-windows\MojaGaleriaZdjec.exe
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\bin\Debug\net8.0-windows\MojaGaleriaZdjec.deps.json
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\bin\Debug\net8.0-windows\MojaGaleriaZdjec.runtimeconfig.json
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\bin\Debug\net8.0-windows\MojaGaleriaZdjec.dll
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\bin\Debug\net8.0-windows\MojaGaleriaZdjec.pdb
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.FormMain.resources
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.csproj.GenerateResource.cache
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.AssemblyInfoInputs.cache
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.AssemblyInfo.cs
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.csproj.CoreCompileInputs.cache
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.dll
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\refint\MojaGaleriaZdjec.dll
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.pdb
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.genruntimeconfig.cache
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\ref\MojaGaleriaZdjec.dll
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.FormNewAlbum.resources
+C:\Users\uczen\Desktop\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.Properties.Resources.resources
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\bin\Debug\net8.0-windows\MojaGaleriaZdjec.exe
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\bin\Debug\net8.0-windows\MojaGaleriaZdjec.deps.json
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\bin\Debug\net8.0-windows\MojaGaleriaZdjec.runtimeconfig.json
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\bin\Debug\net8.0-windows\MojaGaleriaZdjec.dll
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\bin\Debug\net8.0-windows\MojaGaleriaZdjec.pdb
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.FormMain.resources
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.FormNewAlbum.resources
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.Properties.Resources.resources
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.csproj.GenerateResource.cache
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.AssemblyInfoInputs.cache
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.AssemblyInfo.cs
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.csproj.CoreCompileInputs.cache
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.dll
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\refint\MojaGaleriaZdjec.dll
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.pdb
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\MojaGaleriaZdjec.genruntimeconfig.cache
+C:\Users\uczen\Desktop\wszystkie foldery\3G\cs\MojaGaleriaZdjec\MojaGaleriaZdjec\obj\Debug\net8.0-windows\ref\MojaGaleriaZdjec.dll
